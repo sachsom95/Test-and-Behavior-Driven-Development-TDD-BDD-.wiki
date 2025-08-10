@@ -152,7 +152,6 @@ Add a function `perimeter_of_triangle(side1, side2, side3)` that calculates the 
    # or
    pytest --cov=triangle --cov-report=term-missing
    ```
-
 ---
 
 ## Exercise 2: Triangle Type Classifier (Intermediate)

@@ -11,4 +11,20 @@ There are 2 types of mocks
 - Mock
   Mocks an entire object not just a function. This is best used to return a value.
 
+### Patching 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
